@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Қазіргі студенттің психологиялық портреті</title>
+<meta name="claude:search" content="Қазіргі студенттің психологиялық портреті тақырыбындағы 10 слайдтық интерактивті веб-презентация. Слайдтарды көрсеткілермен, нүктелермен немесе пернетақтамен ауыстырады; құрылымдық модель дөңгелегін басып зерттейді, копинг-стратегияларды тиімді не тиімсіз деп болжайды және өзін-өзі тексеру сауалнамасын толтырады. Ашық фонда маржан, сары, көк және жалбыз түсті дөңгелек пішіндермен, ақ карточкалармен безендірілген, титулы мен қорытындысы көк фонды ғылыми жоба презентациясы, слайд-шоу.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@700;800&family=Nunito:wght@400;600;700;800;900&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fbf7f0;--bg2:#eef2ff;--card:#ffffff;--line:#e6e0f0;--ink:#1c1a2e;--soft:#4a4763;--dim:#6e6a88;--coral:#ff6b4a;--sun:#ffc93c;--mint:#34cfa8;--sky:#5b8cff;--lilac:#a78bfa;--rose:#ff8fb1;--blue:#3346d3;--sh:0 10px 30px -12px #2b2a5a33;--hd:'Montserrat Alternates','Montserrat',Arial,sans-serif;--tx:'Nunito','Segoe UI',Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 var(--tx);overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,summary:focus-visible,.seg:focus-visible,circle:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h1,h2,h3{font-family:var(--hd);line-height:1.08;margin:0;font-weight:700;letter-spacing:-.01em}
+h2{font-size:clamp(26px,3.3vw,46px);max-width:22ch}
+h3{font-size:clamp(17px,1.35vw,20px);line-height:1.25}
+p{margin:0}
+b{font-weight:800}
+.lead{font-size:clamp(17px,1.35vw,20px);color:var(--soft);max-width:64ch}
+.tag{display:inline-block;font-size:14px;font-weight:800;color:#fff;background:var(--ink);padding:5px 14px;border-radius:99px;margin-bottom:14px}
+.deck{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}
+.deck::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;height:100%;scroll-snap-align:start;overflow-y:auto;overflow-x:hidden;position:relative;padding:clamp(24px,5vh,64px) max(5vw,18px) 110px;--bc:var(--sun);--bc2:var(--sky);--g:var(--bg);--o1:38%;--o2:28%;--r1:min(24vw,320px);--r2:min(12vw,160px);
+ background:radial-gradient(circle at calc(100% + 5vw) -6vw,color-mix(in srgb,var(--bc) var(--o1),transparent) 0 var(--r1),transparent calc(var(--r1) + 1px)),radial-gradient(circle at -3vw calc(100% + 3vw),color-mix(in srgb,var(--bc2) var(--o2),transparent) 0 var(--r2),transparent calc(var(--r2) + 1px)),var(--g)}
+.slide:nth-child(even){--g:var(--bg2)}
+#s2{--bc:var(--coral);--bc2:var(--sun)}#s3{--bc:var(--mint);--bc2:var(--lilac)}#s4{--bc:var(--lilac);--bc2:var(--coral)}#s5{--bc:var(--sky);--bc2:var(--mint)}#s6{--bc:var(--rose);--bc2:var(--sun)}#s7{--bc:var(--coral);--bc2:var(--sky)}#s8{--bc:var(--mint);--bc2:var(--rose)}#s9{--bc:var(--sun);--bc2:var(--lilac)}
+.in{position:relative;z-index:1;max-width:1240px;margin:0 auto;min-height:100%;display:flex;flex-direction:column;justify-content:center;gap:clamp(18px,3vh,32px)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:center}
+@media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,3vw,40px)}
+.hd>.rv:first-child{flex:1}
+.ill{flex:none;width:clamp(130px,21vw,290px);height:auto;--d:1;overflow:visible}
+.ill .fl{animation:fl 3.5s ease-in-out infinite alternate}
+@media(max-width:520px){.ill{width:92px}}
+.box{background:var(--card);border-radius:22px;padding:clamp(16px,2vw,26px);box-shadow:var(--sh)}
+.src{font-size:13px;color:var(--dim)}
+.slide.dark{--g:var(--blue);--o1:100%;--o2:100%;color:#fff;--ink:#ffffff;--soft:#e3e7ff;--dim:#c3caf7;--line:#ffffff40;--card:#ffffff1c;--bc:var(--sun);--bc2:var(--coral)}
+.dark .tag{background:var(--sun);color:#1c1a2e}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;gap:12px;padding:12px max(3vw,14px);z-index:5;pointer-events:none}
+.bar>*{pointer-events:auto}
+.nb{width:48px;height:48px;flex:none;border-radius:50%;border:0;background:#1c1a2e;color:#fff;display:grid;place-items:center;font-size:20px;box-shadow:var(--sh)}
+.nb:hover{background:var(--coral)}
+.dots{display:flex;gap:2px;justify-content:center;flex-wrap:wrap;background:#ffffffd9;border-radius:99px;padding:2px 10px;flex:0 1 auto;margin:0 auto;box-shadow:var(--sh)}
+.dot{width:30px;height:34px;border:0;background:none;display:grid;place-items:center;padding:0}
+.dot i{display:block;width:9px;height:9px;border-radius:99px;background:#c9c3dc;transition:.3s}
+.dot[aria-current=true] i{width:24px;background:var(--coral)}
+.cnt{font:800 15px var(--tx);color:#1c1a2e;background:#ffffffd9;border-radius:99px;padding:8px 12px;min-width:64px;text-align:center;box-shadow:var(--sh)}
+@media(max-width:600px){.dots{display:none}.cnt{margin:0 auto}}
+.prog{position:fixed;top:0;left:0;height:5px;background:var(--coral);z-index:6;transition:width .4s;border-radius:0 9px 9px 0}
+.on .rv{animation:up .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--d,0)*110ms)}
+@keyframes up{from{opacity:0;transform:translateY(22px)}}
+.s1 h1{font-size:clamp(32px,4.6vw,66px);font-weight:800;max-width:14ch}
+.s1 .uni{color:var(--soft);font-size:15px;line-height:1.5}
+.who{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:16px;background:#ffffff1c;border-radius:18px;padding:14px 18px}
+.who b{color:var(--sun);font-weight:800}
+.hero{width:100%;max-height:70vh}
+.orb{animation:fl 7s ease-in-out infinite alternate}
+@keyframes fl{to{transform:translate(6px,-10px)}}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:760px){.nums{grid-template-columns:minmax(0,1fr)}}
+.num{background:var(--c);border-radius:24px;padding:20px 22px;color:#1c1a2e;box-shadow:var(--sh)}
+.num strong{display:block;font:800 clamp(44px,5.6vw,80px)/1 var(--hd)}
+.num p{margin-top:8px;color:#1c1a2e;font-size:16px}
+.num .src{color:#1c1a2ecc}
+.goal{font-size:clamp(18px,1.6vw,23px)}
+.goal b{color:var(--blue)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tb{border:2px solid var(--ink);background:var(--card);border-radius:99px;padding:9px 18px;min-height:44px;font-weight:800;color:var(--ink)}
+.tb[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.pane{display:none}.pane.act{display:block;animation:up .45s both}
+.list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:760px){.list{grid-template-columns:minmax(0,1fr)}}
+.list.one{grid-template-columns:minmax(0,1fr)}
+.list li{background:var(--card);border-radius:18px;padding:14px 16px 14px 52px;position:relative;color:var(--soft);box-shadow:var(--sh)}
+.list li::before{content:"";position:absolute;left:16px;top:16px;width:22px;height:22px;border-radius:8px;background:var(--c,var(--mint))}
+.list li b{color:var(--ink)}
+.obj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:760px){.obj{grid-template-columns:minmax(0,1fr)}}
+.obj p{color:var(--soft)}.obj b{display:block;color:var(--blue);font-family:var(--hd);font-size:15px;margin-bottom:4px}
+.sch{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:900px){.sch{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sc{text-align:left;background:var(--card);border:0;border-bottom:6px solid var(--c);border-radius:22px;padding:18px;min-height:124px;transition:.25s;display:flex;flex-direction:column;gap:6px;box-shadow:var(--sh)}
+.sc:hover{transform:translateY(-3px)}
+.sc small{color:var(--dim);font-size:14px}
+.sc .yr{font:800 26px var(--hd);color:var(--ink)}
+.sc[aria-pressed=true]{background:var(--c);transform:translateY(-4px)}
+.sc[aria-pressed=true] small{color:#1c1a2e}
+.say{min-height:96px;background:var(--card);border-radius:22px;padding:18px 22px;font-size:clamp(17px,1.4vw,20px);box-shadow:var(--sh);border-left:8px solid var(--coral)}
+.steps{display:flex;gap:10px;flex-wrap:wrap}
+.steps span{flex:1 1 180px;background:var(--card);border-radius:16px;padding:12px 14px;font-size:15px;font-weight:700;color:var(--ink);box-shadow:var(--sh)}
+.sw{display:flex;background:var(--card);border-radius:26px;padding:5px;width:max-content;max-width:100%;flex-wrap:wrap;box-shadow:var(--sh)}
+.sw button{border:0;background:none;border-radius:99px;padding:10px 18px;min-height:44px;font-weight:800;color:var(--soft)}
+.sw button[aria-pressed=true]{background:var(--c);color:#1c1a2e}
+.eff{display:grid;gap:10px;margin-top:14px}
+.eff div{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:16px;background:var(--card);box-shadow:var(--sh)}
+.eff i{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:900;color:#1c1a2e;background:var(--c)}
+.wheel{width:100%;max-width:520px;margin:0 auto;display:block}
+.seg{cursor:pointer;transition:opacity .3s,transform .3s;transform-origin:260px 260px}
+.seg.dimd{opacity:.22}
+.seg.sel{transform:scale(1.05)}
+.wheel text{font-family:var(--tx);font-weight:800;font-size:15px;fill:#1c1a2e;pointer-events:none}
+.mdesc{border-top:8px solid var(--c)}
+.mdesc h3{font-size:clamp(20px,1.9vw,28px);margin-bottom:8px}
+.chain{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;min-height:44px}
+.chain span{padding:6px 12px;border-radius:99px;font-size:14px;font-weight:800;color:#1c1a2e;background:var(--c);animation:up .4s both}
+.chain em{color:var(--dim);font-style:normal;font-weight:800}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{border:0;background:var(--c);color:#1c1a2e;border-radius:14px;padding:10px 18px;min-height:44px;font-weight:800;box-shadow:var(--sh)}
+.btn:hover{transform:translateY(-2px)}
+.cope{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.cp{background:var(--card);border-radius:18px;padding:14px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;transition:.3s;box-shadow:var(--sh);border:2px solid transparent}
+.cp b{font-weight:800}
+.cp .ch{display:flex;gap:6px}
+.cp .ch button{flex:1;border:2px solid var(--line);background:none;border-radius:12px;min-height:40px;font-size:14px;font-weight:800}
+.cp .ch button:hover{border-color:var(--ink)}
+.cp.ok{border-color:var(--mint);background:#e2f8f1}
+.cp.no{border-color:var(--coral);background:#ffe9e3}
+.cp .res{font-size:14px;color:var(--soft)}
+.score{font:800 18px var(--hd);color:#1c1a2e;background:var(--sun);padding:6px 14px;border-radius:99px}
+.mas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:760px){.mas{grid-template-columns:minmax(0,1fr)}}
+.mas div{background:var(--card);border-radius:18px;padding:14px 16px;font-size:15px;color:var(--soft);box-shadow:var(--sh);border-left:8px solid var(--c)}
+.mas b{display:block;color:var(--ink);font-size:16px}
+.venn{width:100%;max-width:430px;display:block;margin:0 auto}
+.venn circle{cursor:pointer;mix-blend-mode:multiply;transition:opacity .3s}
+.venn text{font:800 15px var(--tx);fill:#1c1a2e;pointer-events:none}
+.q{margin-bottom:14px}
+.q p{font-weight:800;margin-bottom:8px}
+.ops{display:flex;flex-wrap:wrap;gap:6px}
+.op{border:2px solid var(--line);background:var(--card);border-radius:99px;padding:7px 14px;min-height:42px;font-size:15px;font-weight:700;color:var(--soft)}
+.op:hover{border-color:var(--ink)}
+.op[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.out{display:grid;gap:8px}
+.out div{padding:12px 14px;border-radius:16px;background:var(--card);border-left:8px solid var(--c);font-size:15px;color:var(--soft);animation:up .4s both;box-shadow:var(--sh)}
+.out div b{color:var(--ink)}
+.meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media(max-width:760px){.meta{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.meta div{background:var(--card);border-radius:18px;padding:12px 16px;font-size:14px;font-weight:700;color:var(--soft);box-shadow:var(--sh)}
+.meta div strong{display:block;font:800 clamp(26px,2.6vw,38px)/1.1 var(--hd);color:var(--ink)}
+.recs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;align-items:start}
+.rc{text-align:left;background:#ffffff1c;border:2px solid #ffffff33;border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;color:#fff}
+.rc:hover{background:#ffffff2e}
+.rc h3{font-size:16px;display:flex;gap:10px;align-items:center}
+.rc h3::before{content:"";flex:none;width:14px;height:14px;border-radius:5px;background:var(--c)}
+.rc p{font-size:15px;color:var(--soft);display:none}
+.rc[aria-expanded=true]{border-color:var(--c);background:#ffffff26}
+.rc[aria-expanded=true] p{display:block;animation:up .35s both}
+.final{background:var(--sun);color:#1c1a2e;border-radius:26px;padding:clamp(18px,2.4vw,30px);box-shadow:0 18px 40px -16px #0006}
+.final p{font:800 clamp(18px,1.7vw,24px)/1.3 var(--hd)}
+.final small{display:block;margin-top:10px;font:600 15px/1.5 var(--tx)}
+details{color:var(--soft);font-size:14px}
+summary{cursor:pointer;font-weight:800;color:var(--ink);min-height:32px}
+details ol{columns:2;column-gap:28px;padding-left:20px}
+@media(max-width:760px){details ol{columns:1}}
+@media(prefers-reduced-motion:reduce){.on .rv,.orb,.ill .fl,.pane.act,.chain span,.out div,.rc p{animation:none!important}.deck{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<main class="deck" id="deck">
+
+<section class="slide s1 dark" id="s1" aria-label="Слайд 1">
+<div class="in grid2">
+ <div style="display:grid;gap:22px">
+  <p class="uni rv">КеАҚ Қарағанды медицина университеті<br>Қазақстан тарихы және ӘСП кафедрасы<br>Әлеуметтік-саяси білім модулі (психология)</p>
+  <div class="rv" style="--d:1"><span class="tag">ғылыми жоба</span><h1>Қазіргі студенттің психологиялық портреті</h1></div>
+  <div class="who rv" style="--d:2">
+   <b>Орындағандар</b><span>Жаулы Диас, Бердиқожа Ерасыл, Бердибаева Арайлым</span>
+   <b>Факультет</b><span>2-009 педиатрия</span>
+   <b>Тексерген</b><span>Әли М.Т.</span>
+  </div>
+  <p class="src rv" style="--d:3">Қарағанды, 2026 · Келесі слайд: → пернесі немесе төмендегі батырма</p>
+ </div>
+ <svg class="hero rv" style="--d:1" viewBox="0 0 440 440" role="img" aria-label="Түрлі түсті алты шеңберден құралған адам басының профилі — портреттің алты құрауышы">
+  <defs>
+   <clipPath id="hc"><path d="M150 410V338C92 318 58 262 58 196 58 112 124 48 210 48c84 0 146 58 150 134l22 52c4 9-2 16-11 16h-13l3 40c2 22-14 34-36 33l-32-2v48l4 41z"/></clipPath>
+   <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e8ff"/></linearGradient>
+  </defs>
+  <circle cx="230" cy="225" r="205" fill="#ffffff14"/>
+  <circle cx="230" cy="225" r="160" fill="none" stroke="#ffffff55" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round"/>
+  <path transform="translate(14 14)" d="M150 410V338C92 318 58 262 58 196 58 112 124 48 210 48c84 0 146 58 150 134l22 52c4 9-2 16-11 16h-13l3 40c2 22-14 34-36 33l-32-2v48l4 41z" fill="#1c1a2e" opacity=".35"/>
+  <path d="M150 410V338C92 318 58 262 58 196 58 112 124 48 210 48c84 0 146 58 150 134l22 52c4 9-2 16-11 16h-13l3 40c2 22-14 34-36 33l-32-2v48l4 41z" fill="url(#hg)"/>
+  <g clip-path="url(#hc)">
+   <circle class="orb" cx="150" cy="150" r="62" fill="#ff6b4a"/>
+   <circle class="orb" style="animation-delay:-2s" cx="242" cy="118" r="54" fill="#ffc93c"/>
+   <circle class="orb" style="animation-delay:-4s" cx="292" cy="200" r="46" fill="#34cfa8"/>
+   <circle class="orb" style="animation-delay:-1s" cx="128" cy="252" r="50" fill="#5b8cff"/>
+   <circle class="orb" style="animation-delay:-3s" cx="215" cy="215" r="44" fill="#a78bfa"/>
+   <circle class="orb" style="animation-delay:-5s" cx="200" cy="322" r="56" fill="#ff8fb1"/>
+   <circle cx="150" cy="150" r="62" fill="none" stroke="#1c1a2e" stroke-width="3" opacity=".15"/>
+  </g>
+  <path d="M150 410V338C92 318 58 262 58 196 58 112 124 48 210 48c84 0 146 58 150 134l22 52c4 9-2 16-11 16h-13l3 40c2 22-14 34-36 33l-32-2v48l4 41z" fill="none" stroke="#1c1a2e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M392 70l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" fill="#ffc93c"/><circle cx="36" cy="330" r="8" fill="#34cfa8"/><circle cx="388" cy="372" r="12" fill="#ff8fb1"/><path d="M30 110l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#fff"/>
+ </svg>
+</div>
+</section>
+
+<section class="slide" id="s2" aria-label="Слайд 2">
+<div class="in">
+ <div class="hd"><div class="rv"><span class="tag">Кіріспе · өзектілік</span><h2>Студенттік шақ — тұлға қалыптасуының ең жауапты кезеңі</h2></div>
+ <svg class="ill rv" viewBox="0 0 240 200" role="img" aria-label="Кітаптар мен ноутбук алдында шаршап отырған студент, қасында сағат">
+  <circle cx="122" cy="100" r="94" fill="#fff"/>
+  <g stroke="#1c1a2e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+   <circle cx="200" cy="46" r="21" fill="#fff"/><path d="M200 33v13l9 6" fill="none"/>
+   <path class="fl" d="M100 38l7-9 7 9 7-9 7 9 7-9" fill="none" stroke="#ff6b4a" stroke-width="4"/>
+   <path d="M76 154c0-32 20-48 44-48s44 16 44 48z" fill="#5b8cff"/>
+   <circle cx="120" cy="80" r="23" fill="#ffd9c2"/>
+   <path d="M96 79c-2-25 50-27 48 0-9-10-38-11-48 0z" fill="#1c1a2e"/>
+   <path d="M108 82h7M125 82h7M114 93q6-3 12 0" fill="none"/>
+   <rect x="90" y="120" width="74" height="34" rx="5" fill="#e4e8ff"/><circle cx="127" cy="137" r="5" fill="#fff"/>
+   <rect x="24" y="142" width="54" height="12" rx="3" fill="#ff6b4a"/>
+   <rect x="30" y="130" width="46" height="12" rx="3" fill="#ffc93c"/>
+   <rect x="22" y="118" width="50" height="12" rx="3" fill="#34cfa8"/>
+   <path d="M176 130h22v18a6 6 0 0 1-6 6h-10a6 6 0 0 1-6-6z" fill="#ff8fb1"/><path d="M198 135h5a5 5 0 0 1 0 10h-5" fill="none"/>
+   <path class="fl" d="M184 122q-4-6 0-12M191 122q-4-6 0-12" fill="none" stroke="#a78bfa"/>
+  </g>
+  <rect x="12" y="152" width="216" height="10" rx="5" fill="#1c1a2e"/>
+ </svg></div>
+ <p class="lead rv" style="--d:1">Ақпараттың шексіз ағыны, әлеуметтік желідегі үздіксіз салыстыру, жоғары академиялық талаптар мен еңбек нарығындағы бәсеке қазіргі студенттің психикалық күйіне тікелей әсер етеді.</p>
+ <div class="nums">
+  <div class="num rv" style="--c:var(--coral);--d:2"><strong data-n="35">35%</strong><p>бірінші курс студенттерінің шамамен осынша үлесінде кемінде бір жиі кездесетін психикалық бұзылыс белгілері анықталған</p><p class="src">Auerbach et al., 2018</p></div>
+  <div class="num rv" style="--c:var(--sun);--d:3"><strong data-n="27">27%</strong><p>медицина студенттерінің шамамен осынша үлесінде депрессия немесе депрессиялық белгілер байқалады; аз бөлігі ғана көмекке жүгінеді</p><p class="src">Rotenstein et al., 2016 (мета-талдау)</p></div>
+  <div class="num rv" style="--c:var(--mint);--d:4"><strong>18–25</strong><p>жас — «қалыптасып келе жатқан ересектік» (emerging adulthood): өзін іздеу, тұрақсыздық, таңдау кезеңі</p><p class="src">Arnett, 2000</p></div>
+ </div>
+ <div class="box rv" style="--d:5"><p class="goal"><b>Мақсаты:</b> қазіргі студенттің психологиялық портретін құрайтын негізгі сипаттарды ғылыми тұрғыдан зерделеу, психологиялық саулығына әсер ететін факторларды талдау және әл-ауқатын нығайту жолдарын ұсыну.</p></div>
+</div>
+</section>
+
+<section class="slide" id="s3" aria-label="Слайд 3">
+<div class="in">
+ <div class="hd"><div class="rv"><span class="tag">Кіріспе · жоба құрылымы</span><h2>Алты міндет, алты әдіс</h2></div>
+ <svg class="ill rv" viewBox="0 0 240 200" role="img" aria-label="Нысана мен оның ортасына тиген жебе — мақсат пен міндеттер">
+  <circle cx="120" cy="100" r="94" fill="#fff"/>
+  <g stroke="#1c1a2e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+   <circle cx="108" cy="112" r="64" fill="#ff6b4a"/><circle cx="108" cy="112" r="46" fill="#fff"/><circle cx="108" cy="112" r="28" fill="#ffc93c"/><circle cx="108" cy="112" r="10" fill="#1c1a2e"/>
+   <path d="M108 112L194 42" fill="none" stroke-width="5"/>
+   <path d="M108 112l20-3-11-13z" fill="#1c1a2e"/>
+   <path d="M188 34l16-14 4 14 14 4-16 14z" fill="#34cfa8"/>
+   <path class="fl" d="M30 46l8 8 16-16" fill="none" stroke="#34cfa8" stroke-width="5"/>
+   <path class="fl" d="M188 150l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#a78bfa"/>
+  </g>
+ </svg></div>
+ <div class="tabs rv" role="tablist" data-tabs="t3" style="--d:1">
+  <button class="tb" role="tab" aria-selected="true" data-p="0">Міндеттері</button>
+  <button class="tb" role="tab" aria-selected="false" data-p="1">Қолданылған әдістер</button>
+  <button class="tb" role="tab" aria-selected="false" data-p="2">Нысаны мен пәні</button>
+ </div>
+ <div data-panes="t3" class="rv" style="--d:2">
+  <div class="pane act"><ul class="list">
+   <li>«Психологиялық портрет» ұғымын және студенттік жастың ерекшеліктерін <b>теориялық тұрғыдан</b> қарастыру</li>
+   <li style="--c:var(--sun)">Студенттің <b>тұлғалық, эмоционалдық, мотивациялық және әлеуметтік</b> сипаттарын талдау</li>
+   <li style="--c:var(--sky)"><b>Цифрлық ортаның</b> (интернет, әлеуметтік желі, гаджеттер) психикаға әсерін айқындау</li>
+   <li style="--c:var(--coral)"><b>Академиялық стресс</b> пен психологиялық саулыққа қатысты тәуекелдерді анықтау</li>
+   <li style="--c:var(--lilac)"><b>Сауалнама</b> арқылы өзін-өзі бағалауды, стресс көздерін, қолдау іздеу тәсілдерін зерттеу</li>
+   <li style="--c:var(--rose)">Психологиялық саулықты қолдау бойынша <b>практикалық ұсыныстар</b> әзірлеу</li>
+  </ul></div>
+  <div class="pane"><ul class="list">
+   <li><b>Теориялық талдау</b> — отандық және шетелдік еңбектерді жинақтау</li>
+   <li style="--c:var(--sun)"><b>Салыстырмалы талдау</b> — тұжырымдамалар мен деректерді салыстыру</li>
+   <li style="--c:var(--sky)"><b>Сипаттамалық әдіс</b> — портреттің негізгі компоненттерін сипаттау</li>
+   <li style="--c:var(--coral)"><b>Жүйелеу және жалпылау</b> — ақпаратты топтастырып, қорытынды жасау</li>
+   <li style="--c:var(--lilac)"><b>Әлеуметтік сауалнама</b> — стресс көздерін, күн тәртібін, қолдау іздеуді анықтау</li>
+   <li style="--c:var(--rose)"><b>Статистикалық өңдеу</b> — абсолютті және пайыздық үлесті есептеу</li>
+  </ul></div>
+  <div class="pane"><div class="obj">
+   <div class="box"><b>Зерттеу нысаны</b><p>Жоғары оқу орнының студенттері</p></div>
+   <div class="box"><b>Зерттеу пәні</b><p>Портретті құрайтын тұлғалық, эмоционалдық, мотивациялық және әлеуметтік сипаттар мен оларға әсер ететін факторлар</p></div>
+   <div class="box" style="grid-column:1/-1"><b>Практикалық маңызы</b><p>Нәтижелерді кураторлар, тьюторлар және студенттік ұйымдар психологиялық қолдау іс-шараларын жоспарлауда пайдалана алады; сауалнама құралы кеңірек таңдамада қайта қолдануға жарамды.</p></div>
+  </div></div>
+ </div>
+</div>
+</section>
+
+<section class="slide" id="s4" aria-label="Слайд 4">
+<div class="in">
+ <div class="hd"><div class="rv"><span class="tag">1-тарау · теориялық негіз</span><h2>Студенттік жас — өзін іздеу мен өзін анықтау кезеңі</h2></div>
+ <svg class="ill rv" viewBox="0 0 240 200" role="img" aria-label="Ашық кітап және оның үстіндегі түлек қалпағы">
+  <circle cx="120" cy="100" r="94" fill="#fff"/>
+  <g stroke="#1c1a2e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M22 172q48-20 98 0q50-20 98 0" fill="none" stroke="#a78bfa" stroke-width="8"/>
+   <path d="M28 166q46-20 92 0q46-20 92 0V96q-46-20-92 0q-46-20-92 0z" fill="#fff"/>
+   <path d="M120 96v70" fill="none"/>
+   <path d="M42 116q30-10 64 0M42 132q30-10 64 0M42 148q30-10 64 0M134 116q30-10 64 0M134 132q30-10 64 0" fill="none" stroke="#c9c3dc"/>
+   <g class="fl"><path d="M120 14l62 22-62 22-62-22z" fill="#1c1a2e"/><path d="M92 46v14c0 10 56 10 56 0V46" fill="#1c1a2e"/><path d="M182 36v22" fill="none"/><circle cx="182" cy="63" r="6" fill="#ffc93c"/></g>
+   <path d="M36 50l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#ffc93c"/>
+  </g>
+ </svg></div>
+ <p class="lead rv" style="--d:1">Ғалымды таңдап, оның студенттік шақ туралы тұжырымын оқыңыз.</p>
+ <div class="sch rv" id="sch" style="--d:2"></div>
+ <p class="say rv" id="say" style="--d:3" aria-live="polite"></p>
+ <div class="rv" style="--d:4"><h3 style="margin-bottom:10px">Студенттік шақтың бес белгісі</h3>
+ <div class="steps"><span>Кәсіби сәйкестік қалыптасады</span><span>Отбасына тәуелділіктен автономияға өту</span><span>Достық пен жақын қатынас тереңдейді</span><span>Абстрактілі және сыни ойлау күшейеді</span><span>Құндылықтар мен дүниетаным жүйеленеді</span></div></div>
+</div>
+</section>
+
+<section class="slide" id="s5" aria-label="Слайд 5">
+<div class="in">
+ <div class="hd"><div class="rv"><span class="tag">1.2–1.3 · Z ұрпағы және цифрлық орта</span><h2>«Цифрлық жергілікті тұрғындар»</h2></div>
+ <svg class="ill rv" viewBox="0 0 240 200" role="img" aria-label="Әлеуметтік желі жазбалары бар смартфон, айналасында хабарлама, жүрекше және түнгі ай">
+  <circle cx="120" cy="100" r="94" fill="#fff"/>
+  <g stroke="#1c1a2e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+   <rect x="80" y="18" width="80" height="164" rx="16" fill="#1c1a2e"/>
+   <rect x="88" y="32" width="64" height="136" rx="8" fill="#e4e8ff"/>
+   <rect x="96" y="42" width="48" height="32" rx="6" fill="#ffc93c"/>
+   <rect x="96" y="80" width="48" height="32" rx="6" fill="#5b8cff"/>
+   <rect x="96" y="118" width="48" height="32" rx="6" fill="#34cfa8"/>
+   <g class="fl"><path d="M22 54h46a8 8 0 0 1 8 8v20a8 8 0 0 1-8 8H42l-12 10V90h-8a8 8 0 0 1-8-8V62a8 8 0 0 1 8-8z" fill="#fff"/><circle cx="34" cy="72" r="2" fill="#1c1a2e"/><circle cx="46" cy="72" r="2" fill="#1c1a2e"/><circle cx="58" cy="72" r="2" fill="#1c1a2e"/></g>
+   <path class="fl" d="M196 66c-9-14-30-5-21 11l21 19 21-19c9-16-12-25-21-11z" fill="#ff6b4a"/>
+   <circle cx="160" cy="22" r="12" fill="#ff8fb1"/><path d="M160 16v6M160 28v.5" fill="none"/>
+   <path d="M40 150a22 22 0 1 0 26-28 17 17 0 1 1-26 28z" fill="#a78bfa"/>
+  </g>
+ </svg></div>
+ <p class="lead rv" style="--d:1">1995–2012 жылдары туған Z ұрпағы үшін технология — табиғи өмір ортасы (Prensky, 2001). Олар бетпе-бет кездесуге аз уақыт бөледі, бірақ қауіпсіздік пен денсаулыққа көбірек мән береді (Twenge, 2017).</p>
+ <div class="grid2" style="align-items:start">
+  <div class="rv" style="--d:2">
+   <div class="tabs" role="tablist" data-tabs="t5" style="margin-bottom:12px">
+    <button class="tb" role="tab" aria-selected="true" data-p="0">Танымдық</button>
+    <button class="tb" role="tab" aria-selected="false" data-p="1">Эмоционалдық</button>
+    <button class="tb" role="tab" aria-selected="false" data-p="2">Мотивациялық</button>
+    <button class="tb" role="tab" aria-selected="false" data-p="3">Әлеуметтік</button>
+    <button class="tb" role="tab" aria-selected="false" data-p="4">Құндылықтық</button>
+   </div>
+   <div data-panes="t5" class="box">
+    <div class="pane act"><p>Ақпаратты жылдам іздейді, мультимедиа форматын жақсы қабылдайды. Бірақ <b>«клиптік» ойлау</b> — ақпаратты қысқа үзінділермен қабылдау — ұзақ шоғырлануға және тереңдетілген оқуға кедергі келтіруі мүмкін.</p></div>
+    <div class="pane"><p>Эмоциялар мен психологиялық мәселелерді ашық талқылауға дайын. Дегенмен <b>жоғары қобалжу, перфекционизм</b> және сәтсіздік қорқынышы жиі кездеседі.</p></div>
+    <div class="pane"><p>Жұмыстың мәні, икемді кесте, <b>өзін-өзі жүзеге асыру</b> және жеке өсу маңызды. Сыртқы марапатпен қатар ішкі мотивация үлкен рөл атқарады.</p></div>
+    <div class="pane"><p>Қарым-қатынастың едәуір бөлігі онлайн жүреді: байланыс жеңілдейді, бірақ <b>терең жақындық жетіспеуі</b> мен жалғыздық сезімі күшеюі мүмкін.</p></div>
+    <div class="pane"><p>Әділдік, теңдік, психикалық саулық, <b>жұмыс пен жеке өмір тепе-теңдігі</b> сияқты ұғымдарға мән беру күшейген.</p></div>
+   </div>
+   <p class="src" style="margin-top:12px">Қазақстандық контекст: отбасы мен үлкендердің пікірі — күшті қолдау көзі, бірақ жеке мақсат пен сыртқы күтулер арасында қайшылық тудыруы мүмкін.</p>
+  </div>
+  <div class="rv" style="--d:3">
+   <h3 style="margin-bottom:12px">Мәселе — технологияда емес, оны қолдану сипатында</h3>
+   <div class="sw" id="sw"><button aria-pressed="true" data-m="0" style="--c:var(--mint)">Белсенді, мақсатты</button><button aria-pressed="false" data-m="1" style="--c:var(--coral)">Пассивті скроллинг</button></div>
+   <div class="eff" id="eff" aria-live="polite"></div>
+  </div>
+ </div>
+</div>
+</section>
+
+<section class="slide" id="s6" aria-label="Слайд 6">
+<div class="in">
+ <div class="rv"><span class="tag">1.5 · құрылымдық модель</span><h2>Портрет алты өзара байланысты құрауыштан тұрады</h2></div>
+ <div class="grid2">
+  <svg class="wheel rv" id="wheel" viewBox="0 0 520 520" role="group" aria-label="Алты құрауыштың дөңгелегі" style="--d:1"></svg>
+  <div class="rv" style="--d:2;display:grid;gap:18px">
+   <div class="mdesc box" id="mdesc" aria-live="polite"></div>
+   <div>
+    <p style="margin-bottom:10px;color:var(--soft)">Құрауыштар бір-бірінен оқшау жұмыс істемейді. Тізбекті көріңіз:</p>
+    <div class="btns"><button class="btn" id="neg" style="--c:var(--coral)">Теріс спираль</button><button class="btn" id="pos" style="--c:var(--mint)">Оң спираль</button></div>
+    <div class="chain" id="chain" aria-live="polite"></div>
+   </div>
+   <p class="src">«Портрет» — диагноз да, стереотип те емес: ол көпшілікке тән үрдістерді сипаттайды, әр адамның жеке тарихы одан ерекшеленуі мүмкін.</p>
+  </div>
+ </div>
+</div>
+</section>
+
+<section class="slide" id="s7" aria-label="Слайд 7">
+<div class="in">
+ <div class="hd"><div class="rv"><span class="tag">2.1 · академиялық стресс</span><h2>Стресс — жағдайдың өзі емес, оны қалай бағалайтынымыз</h2></div>
+ <svg class="ill rv" viewBox="0 0 240 200" role="img" aria-label="Заряды таусылып бара жатқан батарея — эмоционалдық күйіп кету">
+  <circle cx="120" cy="100" r="94" fill="#fff"/>
+  <g stroke="#1c1a2e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+   <path class="fl" d="M54 26h18l-18 18h18M88 14h12l-12 12h12" fill="none" stroke="#5b8cff" stroke-width="4"/>
+   <rect x="34" y="72" width="148" height="72" rx="16" fill="#fff"/>
+   <rect x="182" y="94" width="14" height="28" rx="4" fill="#1c1a2e"/>
+   <rect x="46" y="84" width="26" height="48" rx="7" fill="#ff6b4a"/>
+   <rect x="80" y="84" width="26" height="48" rx="7" fill="none" stroke="#c9c3dc" stroke-dasharray="4 6"/>
+   <rect x="114" y="84" width="26" height="48" rx="7" fill="none" stroke="#c9c3dc" stroke-dasharray="4 6"/>
+   <rect x="148" y="84" width="22" height="48" rx="7" fill="none" stroke="#c9c3dc" stroke-dasharray="4 6"/>
+   <path class="fl" d="M204 36c7 11 11 16 11 22a11 11 0 0 1-22 0c0-6 4-11 11-22z" fill="#5b8cff"/>
+   <path d="M108 156v24M98 170l10 10 10-10" fill="none" stroke="#ff6b4a" stroke-width="5"/>
+  </g>
+ </svg></div>
+ <p class="lead rv" style="--d:1">Селье стрессті организмнің кез келген талапқа жалпы жауабы деп сипаттады (1936). Лазарус пен Фолкманның моделі бойынша бір емтихан біреуге қиындық, екіншісіне мүмкіндік болып көрінеді (1984). Созылмалы стресс <b style="color:#1c1a2e;background:#ffd3c8;padding:0 6px;border-radius:6px">эмоционалдық күйіп кетуге</b> әкеледі:</p>
+ <div class="mas rv" style="--d:2">
+  <div style="--c:var(--coral)"><b>Эмоционалдық сарқылу</b>үнемі шаршау, күштің таусылуы</div>
+  <div style="--c:var(--sun)"><b>Деперсонализация</b>оқуға, адамдарға немқұрайлы, суық қатынас</div>
+  <div style="--c:var(--lilac)"><b>Жеке жетістіктің төмендеуі</b>«мұның бәрі не үшін?», өзіне сенімнің түсуі</div>
+ </div>
+ <p class="src rv" style="--d:2">Маслах пен Джексонның үш өлшемі (Maslach, Jackson, 1981)</p>
+ <div class="rv" style="--d:3">
+  <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px"><h3>Ойын: бұл копинг-стратегия тиімді ме?</h3><span class="score" id="score" aria-live="polite">0 / 10</span></div>
+  <div class="cope" id="cope"></div>
+ </div>
+</div>
+</section>
+
+<section class="slide" id="s8" aria-label="Слайд 8">
+<div class="in">
+ <div class="hd"><div class="rv"><span class="tag">2.2–2.4 · мотивация және қолдау</span><h2>Ішкі мотивация үш қажеттіліктен туады</h2></div>
+ <svg class="ill rv" viewBox="0 0 240 200" role="img" aria-label="Бірге тұрған күлімдеген үш студент және жүрек — әлеуметтік қолдау">
+  <circle cx="120" cy="100" r="94" fill="#fff"/>
+  <g stroke="#1c1a2e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M28 176c0-32 19-48 42-48s42 16 42 48z" fill="#ff6b4a"/>
+   <circle cx="70" cy="104" r="21" fill="#ffd9c2"/><path d="M49 101c0-28 42-28 42 0-9-8-33-8-42 0z" fill="#1c1a2e"/><path d="M63 110q7 6 14 0" fill="none"/>
+   <path d="M128 176c0-32 19-48 42-48s42 16 42 48z" fill="#34cfa8"/>
+   <circle cx="170" cy="104" r="21" fill="#c98e6b"/><path d="M149 101c0-28 42-28 42 0-9-8-33-8-42 0z" fill="#1c1a2e"/><path d="M190 98c10 4 12 18 4 26" fill="none"/><path d="M163 110q7 6 14 0" fill="none"/>
+   <path d="M74 188c0-36 21-54 46-54s46 18 46 54z" fill="#5b8cff"/>
+   <circle cx="120" cy="110" r="23" fill="#f1c19d"/><path d="M97 107c0-30 46-30 46 0-10-9-36-9-46 0z" fill="#6b3f2a"/><path d="M112 117q8 7 16 0" fill="none"/>
+   <path class="fl" d="M120 54c-8-12-27-4-19 10l19 17 19-17c8-14-11-22-19-10z" fill="#ff8fb1"/>
+  </g>
+ </svg></div>
+ <div class="grid2">
+  <div class="rv" style="--d:1">
+   <svg class="venn" id="venn" viewBox="0 0 460 400" role="group" aria-label="Өзін-өзі анықтау теориясының үш қажеттілігі">
+    <circle cx="170" cy="145" r="115" fill="#ff8a6e" opacity=".75" tabindex="0" role="button" aria-label="Автономия"/>
+    <circle cx="290" cy="145" r="115" fill="#8fb0ff" opacity=".75" tabindex="0" role="button" aria-label="Құзыреттілік"/>
+    <circle cx="230" cy="250" r="115" fill="#6fe0c2" opacity=".75" tabindex="0" role="button" aria-label="Байланыстылық"/>
+    <text x="118" y="115" text-anchor="middle">Автономия</text>
+    <text x="345" y="115" text-anchor="middle">Құзыреттілік</text>
+    <text x="230" y="318" text-anchor="middle">Байланыстылық</text>
+    <text x="230" y="186" text-anchor="middle" style="font-size:13px">ішкі мотивация</text>
+   </svg>
+   <p class="box" id="vtxt" aria-live="polite" style="margin-top:10px"></p>
+   <p class="src" style="margin-top:8px">Деси мен Райан (Deci, Ryan, 2000) · шеңберді басыңыз</p>
+  </div>
+  <div class="rv" style="--d:2">
+   <div class="tabs" role="tablist" data-tabs="t8" style="margin-bottom:12px">
+    <button class="tb" role="tab" aria-selected="true" data-p="0">Өзіне сенім</button>
+    <button class="tb" role="tab" aria-selected="false" data-p="1">Өзін-өзі бағалау</button>
+    <button class="tb" role="tab" aria-selected="false" data-p="2">Әлеуметтік қолдау</button>
+   </div>
+   <div data-panes="t8">
+    <div class="pane act"><ul class="list one">
+     <li><b>Маслоу (1954):</b> ұйқысыз, дұрыс тамақтанбаған студенттен жоғары оқу мотивациясын талап ету қиын — алдымен базалық қажеттіліктер</li>
+     <li style="--c:var(--sun)"><b>Бандура (1997):</b> өзіндік тиімділігі жоғары студент қиындыққа төзімді, сәтсіздіктен тез қалпына келеді</li>
+     <li style="--c:var(--sky)"><b>Двек (2006):</b> «өсу менталитеті» — қабілет еңбек пен стратегия арқылы дамиды, қателік — сабақ</li>
+    </ul></div>
+    <div class="pane"><ul class="list one">
+     <li><b>Тұрақты, шынайы</b> өзін-өзі бағалау қиындыққа төтеп беруге көмектеседі</li>
+     <li style="--c:var(--coral)"><b>Төмен немесе бағаға тәуелді</b> бағалау қобалжу мен перфекционизмге әкеледі</li>
+     <li style="--c:var(--lilac)"><b>«Жалған жетістік» (impostor) сезімі</b> — табысты кездейсоқтық деп санап, «әшкереленемін» деп қорқу; медицина студенттерінде жиі талқыланады</li>
+    </ul></div>
+    <div class="pane"><ul class="list one">
+     <li><b>Қорғаушы фактор:</b> отбасы, достар, курстастар, оқытушылар мен тәлімгерлер</li>
+     <li style="--c:var(--sun)"><b>Тең дәрежелі (peer) қолдау:</b> студенттер мәселесін алдымен курстасына айтады</li>
+     <li style="--c:var(--coral)"><b>Стигма:</b> психологқа жүгінуді «әлсіздік» деп қабылдау көмекті кешіктіреді</li>
+     <li style="--c:var(--sky)"><b>ДДСҰ (2022):</b> психикалық денсаулық — аурудың жоқтығы ғана емес, әл-ауқат күйі</li>
+    </ul></div>
+   </div>
+  </div>
+ </div>
+</div>
+</section>
+
+<section class="slide" id="s9" aria-label="Слайд 9">
+<div class="in">
+ <div class="hd"><div class="rv"><span class="tag">3-тарау · зерттеу</span><h2>Анонимді сауалнама: студенттер өздерін қалай бағалайды</h2></div>
+ <svg class="ill rv" viewBox="0 0 240 200" role="img" aria-label="Белгіленген жауаптары бар сауалнама парағы мен қарындаш">
+  <circle cx="120" cy="100" r="94" fill="#fff"/>
+  <g stroke="#1c1a2e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+   <rect x="58" y="26" width="116" height="156" rx="12" fill="#a78bfa"/>
+   <rect x="70" y="42" width="92" height="128" rx="6" fill="#fff"/>
+   <rect x="92" y="16" width="48" height="20" rx="6" fill="#1c1a2e"/>
+   <rect x="80" y="56" width="16" height="16" rx="4" fill="#34cfa8"/><path d="M83 64l4 4 7-8" fill="none"/>
+   <rect x="80" y="84" width="16" height="16" rx="4" fill="#ffc93c"/><path d="M83 92l4 4 7-8" fill="none"/>
+   <rect x="80" y="112" width="16" height="16" rx="4" fill="#fff"/>
+   <rect x="80" y="140" width="16" height="16" rx="4" fill="#fff"/>
+   <path d="M104 64h46M104 92h40M104 120h46M104 148h34" fill="none" stroke="#c9c3dc"/>
+   <g class="fl"><g transform="rotate(32 196 110)"><rect x="188" y="56" width="18" height="84" rx="3" fill="#ffc93c"/><path d="M188 140l9 18 9-18z" fill="#ffd9c2"/><rect x="188" y="50" width="18" height="12" rx="3" fill="#ff8fb1"/></g></g>
+  </g>
+ </svg></div>
+ <div class="meta rv" style="--d:1">
+  <div><strong>15</strong>сұрақ</div><div><strong>7</strong>блок</div><div><strong>1–5</strong>стресс шкаласы</div><div><strong>[N]</strong>респондент</div>
+ </div>
+ <div class="grid2" style="align-items:start">
+  <div class="rv" style="--d:2">
+   <h3 style="margin-bottom:6px">Өзіңізді тексеріп көріңіз</h3>
+   <p class="src" style="margin-bottom:12px">Жауаптар ешқайда сақталмайды. Бұл — диагноз емес, тек бағыттаушы кеңес.</p>
+   <div id="quiz"></div>
+  </div>
+  <div class="rv" style="--d:3;display:grid;gap:14px">
+   <div class="out" id="out" aria-live="polite"></div>
+   <div class="box"><h3 style="margin-bottom:8px">Зерттеу шектеулері</h3><ul style="margin:0;padding-left:18px;color:var(--soft);font-size:15px"><li>Таңдама шағын, ыңғайлы таңдау — жалпылауға болмайды</li><li>Өзін-өзі бағалауға негізделген, клиникалық диагноз емес</li><li>Жауаптарға әлеуметтік қалаулылық әсер етуі мүмкін</li></ul><p class="src" style="margin-top:8px">Google Forms · ҚМУ студенттері · ерікті және анонимді. Нәтижелер кестелері сауалнама деректерімен толтырылады.</p></div>
+  </div>
+ </div>
+</div>
+</section>
+
+<section class="slide dark" id="s10" aria-label="Слайд 10">
+<div class="in">
+ <div class="hd"><div class="rv"><span class="tag">3.3 · ұсыныстар және қорытынды</span><h2>Саулық — жеке жауапкершілік пен университет қолдауының қосындысы</h2></div>
+ <svg class="ill rv" viewBox="0 0 240 200" role="img" aria-label="Құмырада өсіп келе жатқан, жүрек пішінді гүлі бар өсімдік — өсу мен саулық">
+  <circle cx="120" cy="100" r="94" fill="#ffffff26"/>
+  <g stroke="#1c1a2e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M120 132V64" fill="none" stroke-width="4"/>
+   <path d="M120 112c-32 0-46-20-46-32 26 0 46 12 46 32z" fill="#34cfa8"/>
+   <path d="M120 94c28 0 42-18 42-30-24 0-42 12-42 30z" fill="#34cfa8"/>
+   <path class="fl" d="M120 52c-9-13-29-4-20 11l20 18 20-18c9-15-11-24-20-11z" fill="#ff8fb1"/>
+   <path d="M88 142h64l-9 44h-46z" fill="#ff6b4a"/>
+   <rect x="82" y="128" width="76" height="16" rx="5" fill="#ff6b4a"/>
+   <path class="fl" d="M192 36l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" fill="#ffc93c"/>
+   <path d="M44 60l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#fff"/>
+  </g>
+ </svg></div>
+ <div class="recs rv" id="recs" style="--d:1"></div>
+ <div class="final rv" style="--d:2"><p>Студенттің саулығына көңіл бөлу — болашақ маманның, оның ішінде болашақ дәрігердің кәсіби сапасына, ал ол арқылы қоғам денсаулығына салынған инвестиция.</p><small>Ұзаққа созылған төмен көңіл-күй, ұйқының қатты бұзылуы немесе өзіне зиян келтіру туралы ойлар болса — әлеуметтік желіге сүйенбей, дереу психологқа, психотерапевке немесе дәрігерге жүгініңіз.</small></div>
+ <details class="rv" style="--d:3"><summary>Пайдаланылған әдебиеттер (19)</summary><ol>
+  <li>Ананьев Б.Г. Человек как предмет познания, 1968.</li><li>Кон И.С. Психология ранней юности, 1989.</li><li>Эриксон Э. Идентичность: юность и кризис, 1996.</li><li>ҚР «Халық денсаулығы және денсаулық сақтау жүйесі туралы» Кодексі, 2020.</li><li>Arnett J.J. Emerging adulthood // American Psychologist, 2000.</li><li>Auerbach R.P. et al. WHO WMH-ICS // J. Abnormal Psychology, 2018.</li><li>Bandura A. Self-Efficacy: The Exercise of Control, 1997.</li><li>Deci E.L., Ryan R.M. // Psychological Inquiry, 2000.</li><li>Dweck C.S. Mindset, 2006.</li><li>Dyrbye L.N. et al. // Academic Medicine, 2006.</li><li>Lazarus R.S., Folkman S. Stress, Appraisal, and Coping, 1984.</li><li>Maslach C., Jackson S.E. // J. Organizational Behavior, 1981.</li><li>Maslow A.H. Motivation and Personality, 1954.</li><li>Prensky M. Digital natives, digital immigrants, 2001.</li><li>Primack B.A. et al. // Am. J. Preventive Medicine, 2017.</li><li>Rotenstein L.S. et al. // JAMA, 2016.</li><li>Selye H. // Nature, 1936.</li><li>Twenge J.M. iGen, 2017.</li><li>World Health Organization. World mental health report, 2022.</li>
+ </ol></details>
+</div>
+</section>
+
+</main>
+<nav class="bar" aria-label="Слайдтар">
+ <button class="nb" id="prev" aria-label="Алдыңғы слайд">←</button>
+ <div class="dots" id="dots"></div>
+ <span class="cnt" id="cnt">1 / 10</span>
+ <button class="nb" id="fs" aria-label="Толық экран">⤢</button>
+ <button class="nb" id="next" aria-label="Келесі слайд">→</button>
+</nav>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const deck=$('#deck'),slides=$$('.slide'),N=slides.length;
+const rm=matchMedia('(prefers-reduced-motion: reduce)');
+let cur=-1;
+
+$('#dots').innerHTML=slides.map((s,i)=>`<button class="dot" data-i="${i}" aria-label="${i+1}-слайд"><i></i></button>`).join('');
+const go=(i,instant)=>{i=Math.max(0,Math.min(N-1,i));deck.scrollTo({left:i*deck.clientWidth,behavior:instant||rm.matches?'auto':'smooth'})};
+let counted=false;
+const countUp=()=>{if(counted)return;counted=true;$$('[data-n]').forEach(el=>{const t=+el.dataset.n,t0=performance.now();const f=now=>{const p=Math.min(1,(now-t0)/1200);el.textContent=Math.round(t*(1-(1-p)**3))+'%';if(p<1)requestAnimationFrame(f)};if(rm.matches)return;requestAnimationFrame(f)})};
+const mark=i=>{if(i===cur)return;cur=i;$$('.dot').forEach((d,k)=>d.setAttribute('aria-current',k===i));$('#cnt').textContent=`${i+1} / ${N}`;$('#prog').style.width=((i+1)/N*100)+'%';
+ slides.forEach((s,k)=>s.classList.toggle('on',k===i));
+ try{if(location.hash!=='#s'+(i+1))history.replaceState(null,'','#s'+(i+1))}catch(e){}
+ if(i===1)countUp()};
+$('#dots').onclick=e=>{const b=e.target.closest('.dot');if(b)go(+b.dataset.i)};
+$('#prev').onclick=()=>go(cur-1);$('#next').onclick=()=>go(cur+1);
+$('#fs').onclick=()=>{try{const p=document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();p&&p.catch&&p.catch(()=>{})}catch(e){}};
+addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;
+ if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();go(cur+1)}
+ else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(cur-1)}
+ else if(e.key==='Home'){e.preventDefault();go(0)}else if(e.key==='End'){e.preventDefault();go(N-1)}});
+const onScroll=()=>mark(Math.round(deck.scrollLeft/deck.clientWidth));
+deck.addEventListener('scroll',onScroll,{passive:true});
+const fromHash=()=>{const m=/^#s(\d+)$/.exec(location.hash);const i=m?+m[1]-1:0;if(i>=0&&i<N){go(i,true);mark(i)}};
+addEventListener('hashchange',fromHash);
+requestAnimationFrame(fromHash);
+const ro=new ResizeObserver(()=>{if(cur>=0)deck.scrollTo({left:cur*deck.clientWidth})});ro.observe(deck);
+
+$$('[data-tabs]').forEach(tl=>{const panes=$(`[data-panes="${tl.dataset.tabs}"]`).children;
+ tl.onclick=e=>{const b=e.target.closest('.tb');if(!b)return;[...tl.children].forEach(x=>x.setAttribute('aria-selected',x===b));[...panes].forEach((p,k)=>p.classList.toggle('act',k===+b.dataset.p))}});
+
+const SC=[
+ {n:'Б.Г. Ананьев',y:'1968',c:'var(--coral)',t:'Студенттік шақ — ересек адам дамуындағы <b>сензитивті кезең</b>: бұл жаста интеллектуалдық, кәсіби және әлеуметтік қабілеттер қарқынды қалыптасады.'},
+ {n:'И.С. Кон',y:'1989',c:'var(--sun)',t:'Ерте жастық шақ — өзіндік <b>«Мен» бейнесінің</b>, дүниетаным мен өмірлік жоспарлардың қалыптасу кезеңі. Оқу — тек білім емес, өзін-өзі анықтау үдерісі.'},
+ {n:'Э. Эриксон',y:'1996',c:'var(--mint)',t:'Жастық шақтың орталық міндеті — <b>сәйкестікті қалыптастыру</b>. «Мен кіммін, қайда бара жатырмын?» сұрағына жауап болмаса, рөлдік белгісіздік пен ішкі қобалжу туындайды.'},
+ {n:'Дж. Арнетт',y:'2000',c:'var(--sky)',t:'18–25 жас — <b>«қалыптасып келе жатқан ересектік»</b>: өзін іздеу, тұрақсыздық, көп мүмкіндік ішінен таңдау және «жасөспірім де, толық ересек те емеспін» деген сезім.'}];
+const sch=$('#sch');
+sch.innerHTML=SC.map((s,i)=>`<button class="sc" style="--c:${s.c}" data-i="${i}" aria-pressed="false"><span class="yr">${s.y}</span><h3>${s.n}</h3><small>Басыңыз</small></button>`).join('');
+const pickS=i=>{[...sch.children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i));const say=$('#say');say.style.borderColor=SC[i].c;say.innerHTML=SC[i].t};
+sch.onclick=e=>{const b=e.target.closest('.sc');if(b)pickS(+b.dataset.i)};pickS(2);
+
+const DG=[
+ [['+','Білімге қолжетімділік артады, ақпараттық мәдениет дамиды'],['+','Әлеуметтік байланыс кеңейеді, ортақ қызығушылықтағы адамдар табылады'],['+','Оқу, шығармашылық және мазмұнды қарым-қатынас тұлғалық дамуға ықпал етеді']],
+ [['−','Әлеуметтік оқшаулану сезімі: желіні көп қолданатындар өздерін жалғыз сезінеді (Primack et al., 2017)'],['−','Әлеуметтік салыстыру: басқалардың «жарнамаланған» өмірі өз жетістігін төмен бағалауға итермелейді'],['−','Түнгі гаджет ұйқыны қысқартады — зейін, есте сақтау, эмоцияны реттеу әлсірейді']]];
+const sw=$('#sw');
+const setD=m=>{[...sw.children].forEach((b,k)=>b.setAttribute('aria-pressed',k===m));$('#eff').innerHTML=DG[m].map((r,k)=>`<div style="--c:${m?'var(--coral)':'var(--mint)'}"><i>${r[0]}</i><span>${r[1]}</span></div>`).join('')};
+sw.onclick=e=>{const b=e.target.closest('button');if(b)setD(+b.dataset.m)};setD(0);
+
+const MC=[
+ {n:'Когнитивті',c:'#ff6b4a',t:'Зейін, есте сақтау, ойлау стилі, оқу стратегиялары, ақпаратты өңдеу жылдамдығы және оған сыни көзқарас.'},
+ {n:'Эмоционалдық',c:'#ffc93c',t:'Көңіл-күйдің тұрақтылығы, қобалжу мен стресске бейімділік, эмоцияны реттеу, оптимизм немесе пессимизм деңгейі.'},
+ {n:'Мотивациялық',c:'#34cfa8',t:'Оқу және кәсіби мотивация, өмірлік мақсаттар, құндылықтар, жетістікке ұмтылу мен сәтсіздіктен қашу арақатынасы.'},
+ {n:'Тұлғалық',c:'#5b8cff',t:'Өзін-өзі бағалау, өзіндік тиімділік, жауапкершілік, перфекционизм, төзімділік (резилиенттілік).'},
+ {n:'Әлеуметтік',c:'#a78bfa',t:'Қарым-қатынас дағдылары, әлеуметтік қолдау желісі, ұжымдағы орны, онлайн және офлайн байланыс балансы.'},
+ {n:'Мінез-құлықтық',c:'#ff8fb1',t:'Күн тәртібі, ұйқы, тамақтану, дене белсенділігі, уақытты басқару, цифрлық әдеттер, көмек сұрау тәжірибесі.'}];
+const W=$('#wheel'),cx=260,cy=260,R=245,r=100,pt=(a,rad)=>[(cx+rad*Math.cos(a)).toFixed(1),(cy+rad*Math.sin(a)).toFixed(1)];
+W.innerHTML=MC.map((m,i)=>{const g=.025,a0=-Math.PI/2-Math.PI/6+i*Math.PI/3+g,a1=a0+Math.PI/3-2*g,[x0,y0]=pt(a0,R),[x1,y1]=pt(a1,R),[x2,y2]=pt(a1,r),[x3,y3]=pt(a0,r),[tx,ty]=pt((a0+a1)/2,(R+r)/2);
+ return `<g class="seg" data-i="${i}" tabindex="0" role="button" aria-label="${m.n} құрауыш"><path d="M${x0} ${y0}A${R} ${R} 0 0 1 ${x1} ${y1}L${x2} ${y2}A${r} ${r} 0 0 0 ${x3} ${y3}Z" fill="${m.c}"/><text x="${tx}" y="${+ty+5}" text-anchor="middle">${m.n}</text></g>`}).join('')+
+ `<circle cx="${cx}" cy="${cy}" r="${r-12}" fill="#ffffff"/><circle cx="${cx}" cy="${cy}" r="${r-24}" fill="none" stroke="#1c1a2e" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round" opacity=".35"/><text x="${cx}" y="${cy-2}" text-anchor="middle" style="font-family:'Montserrat Alternates',Arial,sans-serif;font-size:18px">Студент</text><text x="${cx}" y="${cy+22}" text-anchor="middle" style="fill:#6e6a88;font-size:14px;font-weight:700">портреті</text>`;
+const segs=[...W.querySelectorAll('.seg')];
+const pickM=(i,keep)=>{segs.forEach((s,k)=>{s.classList.toggle('sel',k===i);if(!keep)s.classList.remove('dimd')});const m=MC[i],d=$('#mdesc');d.style.setProperty('--c',m.c);d.innerHTML=`<h3>${m.n} құрауыш</h3><p style="color:var(--soft)">${m.t}</p>`};
+let tm=[];const stopChain=()=>{tm.forEach(clearTimeout);tm=[]};
+W.addEventListener('click',e=>{const g=e.target.closest('.seg');if(g){stopChain();pickM(+g.dataset.i)}});
+W.addEventListener('keydown',e=>{const g=e.target.closest('.seg');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();stopChain();pickM(+g.dataset.i)}});
+pickM(0);
+const CH={neg:[[5,'Ұйқы жетіспейді'],[0,'Зейін мен есте сақтау төмендейді'],[3,'Өзін-өзі бағалау түседі'],[1,'Қобалжу күшейеді'],[4,'Достардан алыстау']],
+ pos:[[4,'Жақсы әлеуметтік қолдау'],[5,'Тұрақты күн тәртібі'],[0,'Зейін жақсарады'],[3,'Өзіне сенім артады'],[1,'Көңіл-күй тұрақтанады']]};
+const runChain=k=>{stopChain();const c=$('#chain');c.innerHTML='';const seq=CH[k];segs.forEach(s=>s.classList.add('dimd'));
+ seq.forEach(([i,l],n)=>tm.push(setTimeout(()=>{segs[i].classList.remove('dimd');pickM(i,true);c.insertAdjacentHTML('beforeend',(n?'<em>→</em>':'')+`<span style="--c:${MC[i].c}">${l}</span>`)},n*700)));
+ tm.push(setTimeout(()=>segs.forEach(s=>s.classList.remove('dimd')),seq.length*700+700))};
+$('#neg').onclick=()=>runChain('neg');$('#pos').onclick=()=>runChain('pos');
+
+const CP=[['Жоспарлау',1,'проблемаға бағытталған'],['Кейінге қалдыру',0,'мәселе үлкейе түседі'],['Көмек сұрау',1,'проблемаға бағытталған'],['Гаджетке «жасырыну»',0,'шындықтан қашу'],['Жағдайды қайта бағалау',1,'эмоцияға бағытталған'],['Жағдайдан қашу',0,'мәселе шешілмейді'],['Сезімді сөзбен айту',1,'эмоцияға бағытталған'],['Шамадан тыс ұйықтау',0,'шаршау кетпейді'],['Өзін тыныштандыру',1,'эмоцияға бағытталған'],['Мәселені шешу',1,'проблемаға бағытталған']];
+let sc=0,done=0;const cope=$('#cope');
+cope.innerHTML=CP.map((c,i)=>`<div class="cp" data-i="${i}"><b>${c[0]}</b><div class="ch"><button data-a="1">Тиімді</button><button data-a="0">Тиімсіз</button></div></div>`).join('');
+cope.onclick=e=>{const b=e.target.closest('button');if(!b)return;const card=b.closest('.cp'),c=CP[+card.dataset.i],right=+b.dataset.a===c[1];
+ card.classList.add(right?'ok':'no');done++;if(right)sc++;
+ card.querySelector('.ch').outerHTML=`<p class="res"><b>${right?'Дұрыс':'Қате'}</b> — ${c[1]?'тиімді':'тиімсіз'}: ${c[2]}</p>`;
+ $('#score').textContent=`${sc} / ${CP.length}`+(done===CP.length?(sc>=8?' · тамаша!':' · жақсы әрекет'):'')};
+
+const VN=[['Автономия','Өз әрекетін өзі таңдау сезімі. Оқуда — студентке таңдау мүмкіндігін беру.','#ff7a59'],['Құзыреттілік','«Мен істей аламын» деген сезім. Оқуда — жетістікке нақты кері байланыс беру.','#7cc4ff'],['Байланыстылық','Маңызды адамдармен тығыз қарым-қатынас. Оқуда — ұжымдық қолдау атмосферасы.','#8fe0c4']];
+const vc=[...$('#venn').querySelectorAll('circle')];
+const pickV=i=>{vc.forEach((c,k)=>c.setAttribute('opacity',k===i?'.95':'.4'));const v=VN[i];$('#vtxt').innerHTML=`<b style="background:${v[2]};color:#1c1a2e;padding:2px 10px;border-radius:8px">${v[0]}</b> <span style="color:var(--soft)">${v[1]} Үш қажеттілік қанағаттанса — ішкі мотивация мен әл-ауқат артады; бақылау мен қысым қызығушылықты төмендетеді.</span>`};
+vc.forEach((c,i)=>{c.addEventListener('click',()=>pickV(i));c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pickV(i)}})});pickV(0);
+
+const QZ=[['Қазіргі стресс деңгейіңіз (1 — өте төмен, 5 — өте жоғары)',['1','2','3','4','5']],['Тәулігіне қанша ұйықтайсыз?',['6 сағ. аз','6–7 сағ.','7–8 сағ.','8 сағ. көп']],['Әлеуметтік желіде күніне',['2 сағ. аз','2–4 сағ.','4–6 сағ.','6 сағ. көп']],['Қиын жағдайда кімнен көмек сұрайсыз?',['Достарым','Отбасым','Психолог','Интернет','Ешкімнен']]];
+const ans=[2,2,1,0];
+const qz=$('#quiz');
+qz.innerHTML=QZ.map((q,i)=>`<div class="q"><p>${q[0]}</p><div class="ops" data-q="${i}">${q[1].map((o,k)=>`<button class="op" data-k="${k}" aria-pressed="${ans[i]===k}">${o}</button>`).join('')}</div></div>`).join('');
+const adv=()=>{const o=[];
+ if(ans[0]>=3)o.push(['var(--coral)','<b>Стресс жоғары.</b> Уақытты жоспарлау, басымдықтарды ажырату, релаксация мен зейінділік (mindfulness) дағдылары көмектеседі.']);
+ else o.push(['var(--mint)','<b>Стресс бақылауда.</b> Қысқа мерзімді стресс тіпті мобилизациялауы мүмкін — тепе-теңдікті сақтаңыз.']);
+ if(ans[1]<=1)o.push(['var(--sun)','<b>Ұйқы 7 сағаттан аз.</b> Ересектерге 7–9 сағат ұсынылады: ұйқы тапшылығы зейін мен көңіл-күйге әсер етеді.']);
+ if(ans[2]>=2)o.push(['var(--sky)','<b>Желіде 4 сағаттан көп.</b> Цифрлық гигиена: түнде гаджетті шектеу, мақсатты қолдану, «цифрлық детокс».']);
+ if(ans[3]===4)o.push(['var(--lilac)','<b>Ешкімге жүгінбейсіз.</b> Көмек сұрау — әлсіздік емес. Курстас, куратор немесе университет психологы — құпия қолдау көзі.']);
+ else if(ans[3]===2)o.push(['var(--mint)','<b>Маманға жүгінуге дайынсыз</b> — бұл психологиялық сауаттылықтың жақсы белгісі.']);
+ else if(ans[3]===3)o.push(['var(--lilac)','<b>Интернеттен іздейсіз.</b> Желідегі «өзіндік диагностика» қате шешімге әкелуі мүмкін — сенімді дерек көзі мен маманды таңдаңыз.']);
+ if(o.length<3)o.push(['var(--rose)','<b>Күнделікті қорғаныс:</b> дене белсенділігі, теңгерімді тамақтану және жақын адамдармен қарым-қатынас.']);
+ $('#out').innerHTML=o.map(x=>`<div style="--c:${x[0]}">${x[1]}</div>`).join('')};
+qz.onclick=e=>{const b=e.target.closest('.op');if(!b)return;const g=b.parentElement,i=+g.dataset.q;ans[i]=+b.dataset.k;[...g.children].forEach(x=>x.setAttribute('aria-pressed',x===b));adv()};adv();
+
+const RC=[['Психологиялық қызметті қолжетімді ету','var(--coral)','Құпия, тегін кеңес беру қызметін нығайту, онлайн-тіркеу енгізу және ол туралы жүйелі хабарлау — стигманы азайтады.'],
+ ['Психологиялық сауаттылық','var(--sun)','Бірінші курсқа стрессті басқару, уақытты жоспарлау, ұйқы гигиенасы бойынша семинарлар; «Студенттің психологиялық әл-ауқаты» таңдау пәні.'],
+ ['Бейімделуді қолдау','var(--mint)','Жаңа студенттерге «тәлімгер» (жоғары курс студенті) бағдарламасы, кураторлар мен тьюторлар жұмысын күшейту.'],
+ ['Цифрлық гигиена','var(--sky)','Желідегі уақытты бақылау, түнде гаджетті шектеу, «цифрлық детокс» акциялары, құралдарды мақсатты пайдалану.'],
+ ['Жүктемені реттеу','var(--lilac)','Емтихан мен бақылау жұмыстарын біркелкі бөлу; түсінікті кері байланыс пен әділ бағалау критерийлері.'],
+ ['Денсаулық мәдениеті','var(--rose)','Спорт секциялары, серуендеу клубтары, шығармашылық үйірмелер, волонтерлік — стрестің табиғи «буфері».'],
+ ['Бірін-бірі қолдау','var(--mint)','Курстастар арасында қолдау топтары; күйзеліс белгілерін байқап, алғашқы психологиялық көмек көрсетуге үйрету.']];
+const recs=$('#recs');
+recs.innerHTML=RC.map((r,i)=>`<button class="rc" style="--c:${r[1]}" aria-expanded="${i===0}"><h3>${r[0]}</h3><p>${r[2]}</p></button>`).join('');
+recs.onclick=e=>{const b=e.target.closest('.rc');if(b)b.setAttribute('aria-expanded',b.getAttribute('aria-expanded')!=='true')};
+}
+</script>
+</body>
+</html>
